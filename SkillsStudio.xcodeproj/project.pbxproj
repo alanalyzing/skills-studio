@@ -1,0 +1,389 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA11BB22CC33DD44EE55FF66 /* GlassUI.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB22CC33DD44EE55FF660011 /* GlassUI.swift */; };
+		F3EB1DD40F7AFFCF4C5B2777 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A8C13525269D9F9FAC9D986 /* ContentView.swift */; };
+		36F78C1ED1350BA797A4CFC3 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = D36B4ECB8B5EBA81FCE11149 /* Models.swift */; };
+		F5AAD6ED852340D70591145D /* EventGroupingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4537B3ED45E0BE2B5F0329F3 /* EventGroupingService.swift */; };
+		8D32BA469CB9238D0645C8C1 /* EventMonitorService.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECDCC3B6EFEB66B6621BD310 /* EventMonitorService.swift */; };
+		0D0BFB21AA51FD234B5B113C /* ExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B8EF56CD6A4E65B1AA267A2 /* ExportService.swift */; };
+		78FABF6B2ABB1DEA42FCCAD3 /* GeminiService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C37FE29B38C32D2746570540 /* GeminiService.swift */; };
+		3E3F7066D46F3FE71BB324F3 /* ManusAPIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7007833189DF1889C5417CFB /* ManusAPIService.swift */; };
+		573B5E1727B175258FAD585E /* OCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FB74ECE202E7477E972BC3A /* OCRService.swift */; };
+		D36EF539FD4CC6CBE38F0502 /* ScreenCaptureService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ADF2E28C41D1255707B0FF8 /* ScreenCaptureService.swift */; };
+		6E3AF4E2CE8BA1ED2E893D8B /* ScreenshotDeduplicationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A52257E89DB9D6833D2ED744 /* ScreenshotDeduplicationService.swift */; };
+		A06E33CE019B0C22DA68012D /* SkillGeneratorService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 592A66E1FAE79C957E11CE28 /* SkillGeneratorService.swift */; };
+		9213D006AC788D8A0C2BC418 /* SkillPackService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3FC25DD3428AE8E9CF867AB /* SkillPackService.swift */; };
+		CBF1AAEC94DB56FA82891E28 /* SkillQualityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F425776EA093970B4DB6A7E1 /* SkillQualityService.swift */; };
+		85A3A964D6F5DB9B308A8428 /* SkillsStudioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296F806098BB2B2FEE2798A9 /* SkillsStudioApp.swift */; };
+		62F16F2E8E2BEDFF2B57F2A5 /* MarkdownRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD6BAAFA8F69BB17FE32E3B7 /* MarkdownRenderer.swift */; };
+		2B5895A579C4AEC356966ACF /* RecordingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1F671ABA7089A33BBD18DDB /* RecordingViewModel.swift */; };
+		9AF0BCF56B59178E78F7A6D0 /* SessionsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F7F0C3C8AAF5514C21A703E /* SessionsViewModel.swift */; };
+		538B73D9C1DBA31A4106E53D /* SkillsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9A9D901CBB8F73C9ACA9F40 /* SkillsViewModel.swift */; };
+		39D85ACA661686F1794BE8F2 /* DynamicIslandView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15F4AF1A3DFC3B56EE213B8F /* DynamicIslandView.swift */; };
+		52C215FE00E3AD080DD25797 /* PlaybackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 593A606369873DD4B47421A2 /* PlaybackView.swift */; };
+		54684B0D1D5EA8D59FF10A75 /* QualityScoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B10498BA974FCC666FC3156 /* QualityScoreView.swift */; };
+		5C67B091061F5847FB164168 /* RecorderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6B4C6B03B636E04B85ED406 /* RecorderView.swift */; };
+		3AEDFB12B504370AA798FFC2 /* ScreenshotTimelineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 062E84330ACF1CE6A5999191 /* ScreenshotTimelineView.swift */; };
+		B7B972D18E191D9183277C84 /* SessionsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63C0D11E2E38F91B4EF2108F /* SessionsListView.swift */; };
+		C76CF81ABFC3C37D56B7AAA1 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81B77F5B270FBFC9720C6C88 /* SettingsView.swift */; };
+		1D39F2D67B13C2EE453190A9 /* SkillsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBE105F019BD2C80C712CBB7 /* SkillsListView.swift */; };
+		45063ABC17DA08DC08B80AB9 /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E65BC0A955198C59531ABE8 /* WelcomeView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AE000015000000000000APPR /* SkillsStudio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SkillsStudio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0096DDB5D5C93DB7732319BF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		EB235E0B46C1262231CE57DE /* SkillsStudio.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SkillsStudio.entitlements; sourceTree = "<group>"; };
+		0A8C13525269D9F9FAC9D986 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D36B4ECB8B5EBA81FCE11149 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		4537B3ED45E0BE2B5F0329F3 /* EventGroupingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventGroupingService.swift; sourceTree = "<group>"; };
+		ECDCC3B6EFEB66B6621BD310 /* EventMonitorService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventMonitorService.swift; sourceTree = "<group>"; };
+		7B8EF56CD6A4E65B1AA267A2 /* ExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportService.swift; sourceTree = "<group>"; };
+		C37FE29B38C32D2746570540 /* GeminiService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiService.swift; sourceTree = "<group>"; };
+		7007833189DF1889C5417CFB /* ManusAPIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManusAPIService.swift; sourceTree = "<group>"; };
+		6FB74ECE202E7477E972BC3A /* OCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRService.swift; sourceTree = "<group>"; };
+		1ADF2E28C41D1255707B0FF8 /* ScreenCaptureService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenCaptureService.swift; sourceTree = "<group>"; };
+		A52257E89DB9D6833D2ED744 /* ScreenshotDeduplicationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotDeduplicationService.swift; sourceTree = "<group>"; };
+		592A66E1FAE79C957E11CE28 /* SkillGeneratorService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillGeneratorService.swift; sourceTree = "<group>"; };
+		C3FC25DD3428AE8E9CF867AB /* SkillPackService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillPackService.swift; sourceTree = "<group>"; };
+		F425776EA093970B4DB6A7E1 /* SkillQualityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillQualityService.swift; sourceTree = "<group>"; };
+		296F806098BB2B2FEE2798A9 /* SkillsStudioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillsStudioApp.swift; sourceTree = "<group>"; };
+		AD6BAAFA8F69BB17FE32E3B7 /* MarkdownRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownRenderer.swift; sourceTree = "<group>"; };
+		D1F671ABA7089A33BBD18DDB /* RecordingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingViewModel.swift; sourceTree = "<group>"; };
+		0F7F0C3C8AAF5514C21A703E /* SessionsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionsViewModel.swift; sourceTree = "<group>"; };
+		C9A9D901CBB8F73C9ACA9F40 /* SkillsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillsViewModel.swift; sourceTree = "<group>"; };
+		BB22CC33DD44EE55FF660011 /* GlassUI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassUI.swift; sourceTree = "<group>"; };
+		15F4AF1A3DFC3B56EE213B8F /* DynamicIslandView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DynamicIslandView.swift; sourceTree = "<group>"; };
+		593A606369873DD4B47421A2 /* PlaybackView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackView.swift; sourceTree = "<group>"; };
+		8B10498BA974FCC666FC3156 /* QualityScoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QualityScoreView.swift; sourceTree = "<group>"; };
+		A6B4C6B03B636E04B85ED406 /* RecorderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecorderView.swift; sourceTree = "<group>"; };
+		062E84330ACF1CE6A5999191 /* ScreenshotTimelineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotTimelineView.swift; sourceTree = "<group>"; };
+		63C0D11E2E38F91B4EF2108F /* SessionsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionsListView.swift; sourceTree = "<group>"; };
+		81B77F5B270FBFC9720C6C88 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		FBE105F019BD2C80C712CBB7 /* SkillsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillsListView.swift; sourceTree = "<group>"; };
+		6E65BC0A955198C59531ABE8 /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AE000013000000000000FPHS /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AE000001000000000000MAIN = {
+			isa = PBXGroup;
+			children = (
+				AE000002000000000000SRCS /* SkillsStudio */,
+				AE000008000000000000PROD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AE000008000000000000PROD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AE000015000000000000APPR /* SkillsStudio.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AE000002000000000000SRCS /* SkillsStudio */ = {
+			isa = PBXGroup;
+			children = (
+				0096DDB5D5C93DB7732319BF /* Info.plist */,
+				EB235E0B46C1262231CE57DE /* SkillsStudio.entitlements */,
+				0A8C13525269D9F9FAC9D986 /* ContentView.swift */,
+				296F806098BB2B2FEE2798A9 /* SkillsStudioApp.swift */,
+				AE000003000000000000MODL /* Models */,
+				AE000004000000000000SRVC /* Services */,
+				AE000005000000000000VMDS /* ViewModels */,
+				AE000006000000000000VIEW /* Views */,
+				AE000007000000000000UTIL /* Utilities */,
+			);
+			path = SkillsStudio;
+			sourceTree = "<group>";
+		};
+		AE000003000000000000MODL /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D36B4ECB8B5EBA81FCE11149 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AE000004000000000000SRVC /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				4537B3ED45E0BE2B5F0329F3 /* EventGroupingService.swift */,
+				ECDCC3B6EFEB66B6621BD310 /* EventMonitorService.swift */,
+				7B8EF56CD6A4E65B1AA267A2 /* ExportService.swift */,
+				C37FE29B38C32D2746570540 /* GeminiService.swift */,
+				7007833189DF1889C5417CFB /* ManusAPIService.swift */,
+				6FB74ECE202E7477E972BC3A /* OCRService.swift */,
+				1ADF2E28C41D1255707B0FF8 /* ScreenCaptureService.swift */,
+				A52257E89DB9D6833D2ED744 /* ScreenshotDeduplicationService.swift */,
+				592A66E1FAE79C957E11CE28 /* SkillGeneratorService.swift */,
+				C3FC25DD3428AE8E9CF867AB /* SkillPackService.swift */,
+				F425776EA093970B4DB6A7E1 /* SkillQualityService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AE000005000000000000VMDS /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				D1F671ABA7089A33BBD18DDB /* RecordingViewModel.swift */,
+				0F7F0C3C8AAF5514C21A703E /* SessionsViewModel.swift */,
+				C9A9D901CBB8F73C9ACA9F40 /* SkillsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		AE000006000000000000VIEW /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				15F4AF1A3DFC3B56EE213B8F /* DynamicIslandView.swift */,
+				BB22CC33DD44EE55FF660011 /* GlassUI.swift */,
+				593A606369873DD4B47421A2 /* PlaybackView.swift */,
+				8B10498BA974FCC666FC3156 /* QualityScoreView.swift */,
+				A6B4C6B03B636E04B85ED406 /* RecorderView.swift */,
+				062E84330ACF1CE6A5999191 /* ScreenshotTimelineView.swift */,
+				63C0D11E2E38F91B4EF2108F /* SessionsListView.swift */,
+				81B77F5B270FBFC9720C6C88 /* SettingsView.swift */,
+				FBE105F019BD2C80C712CBB7 /* SkillsListView.swift */,
+				6E65BC0A955198C59531ABE8 /* WelcomeView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AE000007000000000000UTIL /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				AD6BAAFA8F69BB17FE32E3B7 /* MarkdownRenderer.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AE00000B000000000000TARG /* SkillsStudio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AE00000D000000000000BCLT /* Build configuration list for PBXNativeTarget "SkillsStudio" */;
+			buildPhases = (
+				AE000012000000000000SPHS /* Sources */,
+				AE000013000000000000FPHS /* Frameworks */,
+				AE000014000000000000RPHS /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SkillsStudio;
+			productName = SkillsStudio;
+			productReference = AE000015000000000000APPR /* SkillsStudio.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AE00000A000000000000PROJ /* Project object */ = {
+			isa = PBXProject;
+			buildConfigurationList = AE00000C000000000000BCLP /* Build configuration list for PBXProject "SkillsStudio" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AE000001000000000000MAIN;
+			productRefGroup = AE000008000000000000PROD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AE00000B000000000000TARG /* SkillsStudio */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AE000014000000000000RPHS /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AE000012000000000000SPHS /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F3EB1DD40F7AFFCF4C5B2777 /* ContentView.swift in Sources */,
+				36F78C1ED1350BA797A4CFC3 /* Models.swift in Sources */,
+				F5AAD6ED852340D70591145D /* EventGroupingService.swift in Sources */,
+				8D32BA469CB9238D0645C8C1 /* EventMonitorService.swift in Sources */,
+				0D0BFB21AA51FD234B5B113C /* ExportService.swift in Sources */,
+				78FABF6B2ABB1DEA42FCCAD3 /* GeminiService.swift in Sources */,
+				3E3F7066D46F3FE71BB324F3 /* ManusAPIService.swift in Sources */,
+				573B5E1727B175258FAD585E /* OCRService.swift in Sources */,
+				D36EF539FD4CC6CBE38F0502 /* ScreenCaptureService.swift in Sources */,
+				6E3AF4E2CE8BA1ED2E893D8B /* ScreenshotDeduplicationService.swift in Sources */,
+				A06E33CE019B0C22DA68012D /* SkillGeneratorService.swift in Sources */,
+				9213D006AC788D8A0C2BC418 /* SkillPackService.swift in Sources */,
+				CBF1AAEC94DB56FA82891E28 /* SkillQualityService.swift in Sources */,
+				85A3A964D6F5DB9B308A8428 /* SkillsStudioApp.swift in Sources */,
+				62F16F2E8E2BEDFF2B57F2A5 /* MarkdownRenderer.swift in Sources */,
+				2B5895A579C4AEC356966ACF /* RecordingViewModel.swift in Sources */,
+				9AF0BCF56B59178E78F7A6D0 /* SessionsViewModel.swift in Sources */,
+				538B73D9C1DBA31A4106E53D /* SkillsViewModel.swift in Sources */,
+				39D85ACA661686F1794BE8F2 /* DynamicIslandView.swift in Sources */,
+				AA11BB22CC33DD44EE55FF66 /* GlassUI.swift in Sources */,
+				52C215FE00E3AD080DD25797 /* PlaybackView.swift in Sources */,
+				54684B0D1D5EA8D59FF10A75 /* QualityScoreView.swift in Sources */,
+				5C67B091061F5847FB164168 /* RecorderView.swift in Sources */,
+				3AEDFB12B504370AA798FFC2 /* ScreenshotTimelineView.swift in Sources */,
+				B7B972D18E191D9183277C84 /* SessionsListView.swift in Sources */,
+				C76CF81ABFC3C37D56B7AAA1 /* SettingsView.swift in Sources */,
+				1D39F2D67B13C2EE453190A9 /* SkillsListView.swift in Sources */,
+				45063ABC17DA08DC08B80AB9 /* WelcomeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AE00000E000000000000DBGP /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AE00000F000000000000RELP /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		AE000010000000000000DBGT /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = SkillsStudio/SkillsStudio.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SkillsStudio/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.manus.skillsstudio;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AE000011000000000000RELT /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = SkillsStudio/SkillsStudio.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SkillsStudio/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.manus.skillsstudio;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AE00000C000000000000BCLP /* Build configuration list for PBXProject "SkillsStudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AE00000E000000000000DBGP /* Debug */,
+				AE00000F000000000000RELP /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AE00000D000000000000BCLT /* Build configuration list for PBXNativeTarget "SkillsStudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AE000010000000000000DBGT /* Debug */,
+				AE000011000000000000RELT /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = AE00000A000000000000PROJ /* Project object */;
+}
